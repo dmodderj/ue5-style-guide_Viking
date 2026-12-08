@@ -1,5 +1,5 @@
-# [Gamemakin](https://gamemak.in) UE5Style Guide() {
-
+# UE5Style Guide() {
+from [Gamemakin](https://gamemak.in) 
 *A mostly reasonable approach to Unreal Engine 5*
 
 Heavily inspired by the [Airbnb Javascript Style Guide](https://github.com/airbnb/javascript).
